@@ -5,4 +5,4 @@ compatibility_date = "2026-12-04"
 [[d1_databases]]
 binding = "DB"
 database_name = "class-market-db"
-database_id = "PUT_YOUR_D1_DATABASE_ID_HERE"
+database_id = "c83b46d2-0a0b-4400-aa3c-75b0de08b6da"
